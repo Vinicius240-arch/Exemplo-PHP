@@ -11,8 +11,9 @@ if($_SERVER['REQUEST_METHOD'] == 'POST') {
          $mensagem='boa noite ';
      }
          */
-        swicth($_POST['periodo']) {
-            case 'm':
+        swicth($_POST['periodo']) 
+        {
+            case 'm'; 
                 $mensagem = 'bom dia';
                 break;
             case 't':
@@ -23,7 +24,7 @@ if($_SERVER['REQUEST_METHOD'] == 'POST') {
         }
       $mensagem .= $_POST['nome'];
       // $mensagem = $mensagem . $_POST['nome']
-} else{
+} else {
     $mensagem = "digite seu nome: ";
 }
 ?>
